@@ -1,0 +1,32 @@
+{
+  "iron": {
+    "why_needed": "Iron helps make hemoglobin, which carries oxygen in blood.",
+    "foods": ["Spinach", "Lentils", "Chickpeas", "Red meat", "Eggs", "Pumpkin seeds", "Fortified cereals"],
+    "absorption_tip": "Vitamin C-rich foods (lemon, oranges, guava) can help iron absorption.",
+    "avoid_with": "Tea/coffee with meals can reduce absorption."
+  },
+  "calcium": {
+    "why_needed": "Calcium supports bones, teeth, muscle and nerve function.",
+    "foods": ["Milk", "Curd/yogurt", "Cheese", "Ragi (finger millet)", "Tofu", "Sesame seeds", "Almonds"],
+    "absorption_tip": "Vitamin D helps calcium absorption.",
+    "avoid_with": ""
+  },
+  "vitamin_d": {
+    "why_needed": "Vitamin D helps absorb calcium and supports bone and immune health.",
+    "foods": ["Egg yolk", "Fatty fish", "Fortified milk", "Fortified cereals"],
+    "absorption_tip": "Safe sunlight exposure helps the body produce vitamin D.",
+    "avoid_with": ""
+  },
+  "vitamin_b12": {
+    "why_needed": "B12 is important for nerves and red blood cell formation.",
+    "foods": ["Eggs", "Milk", "Fish", "Chicken", "Fortified cereals"],
+    "absorption_tip": "",
+    "avoid_with": ""
+  },
+  "folate": {
+    "why_needed": "Folate supports red blood cell production and DNA synthesis.",
+    "foods": ["Leafy greens", "Beans", "Peas", "Avocado", "Citrus fruits"],
+    "absorption_tip": "",
+    "avoid_with": ""
+  }
+}
